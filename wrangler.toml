@@ -1,0 +1,12 @@
+name = "vantyx-active-servers"
+main = "worker.js"
+compatibility_date = "2026-02-11"
+
+# 1) Create D1 first:
+#    wrangler d1 create vantyx_active_servers
+# 2) Paste the returned database_id below.
+
+[[d1_databases]]
+binding = "DB"
+database_name = "vantyx_active_servers"
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
