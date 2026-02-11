@@ -9,4 +9,4 @@ compatibility_date = "2026-02-11"
 [[d1_databases]]
 binding = "DB"
 database_name = "vantyx_active_servers"
-database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+database_id = "Rb251a743-852e-459b-8324-7cd34f3ef687"
